@@ -1,0 +1,1 @@
+ type="button" apply="document.getElementById('demo').innerHTML=Date()";
